@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "297202381147",
+    "project_id": "saver-app-b672f",
+    "storage_bucket": "saver-app-b672f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297202381147:android:8f41dc3feef8ba1921aa7e",
+        "android_client_info": {
+          "package_name": "com.example.ai_beach_guardian"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkmFPFY6IrSM-BxLwKR3o2ADvgTKDMwrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
